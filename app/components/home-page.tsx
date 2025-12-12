@@ -1,4 +1,4 @@
-import { Brain, BookOpen, Award } from "lucide-react";
+import { BookOpen, Award } from "lucide-react";
 import { categories } from "../data/exercises";
 import { Category } from "../types";
 
@@ -12,7 +12,6 @@ export function HomePage({ onSelectCategory }: HomePageProps) {
       <div className="max-w-6xl mx-auto p-6">
         <header className="text-center mb-12 pt-8">
           <div className="flex items-center justify-center gap-4 mb-4">
-            <Brain className="w-16 h-16 text-blue-600" />
             <h1 className="text-5xl font-bold text-gray-800">
               Matemática Visual
             </h1>
